@@ -21,7 +21,7 @@ Assuming you already own Save Wizard (if you don't just skip to the 2nd method),
 
 If you don’t own savewizard or a jailbroken PS4 you can use these bots to decrypt and encrypt saves. This will only explain how to do it in protobuffers
 
-1. Join a Discord server that hosts PS4 save bots like [Protobuffer](https://discord.gg/xcier-752300555355029566) (bots are not that active anymore on this server)
+1. Join a Discord server that hosts PS4 save bots like [Protobuffer](https://discord.gg/bsefPXcB5h)
 2. Go to the assign roles channel and get the modding role by clicking on the reaction
 
 ![image](https://github.com/user-attachments/assets/3269f21f-8774-4386-9f7a-45aaf41e88da)
